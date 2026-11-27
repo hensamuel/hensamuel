@@ -1,5 +1,7 @@
 <div align="center">
 
+**English** · [Português (BR)](./README.pt-BR.md)
+
 <img src="./assets/header.svg" width="100%" alt="Henrique Samuel — Software development, Linux and open source" />
 
 ### Build. Experiment. Learn.
@@ -15,13 +17,6 @@
 I'm a systems development student and Linux enthusiast from Brazil. I enjoy building practical tools, exploring how software works and experimenting with new technologies.
 
 My interests include desktop applications, cross-platform development, Minecraft modding and software optimization.
-
-<details>
-<summary>Sobre mim · Português</summary>
-
-Sou estudante de Desenvolvimento de Sistemas e entusiasta de Linux. Gosto de criar ferramentas, explorar tecnologias, desenvolver mods e buscar soluções que funcionem em diferentes plataformas.
-
-</details>
 
 ## Technologies
 
@@ -44,10 +39,11 @@ Sou estudante de Desenvolvimento de Sistemas e entusiasta de Linux. Gosto de cri
 
 <div align="center">
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=hensamuel&amp;bg_color=100d19&amp;color=d8b4fe&amp;line=a855f7&amp;point=f3e8ff&amp;area=true&amp;hide_border=true" alt="GitHub contribution activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hensamuel&amp;bg_color=100d19&amp;color=d8b4fe&amp;line=a855f7&amp;point=f3e8ff&amp;area=true&amp;hide_border=true&amp;hide_title=true&amp;custom_title=Contribution%20activity" alt="GitHub contribution activity graph" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=hensamuel&amp;show_icons=true&amp;hide_border=true&amp;bg_color=100d19&amp;title_color=c084fc&amp;text_color=e9d5ff&amp;icon_color=a855f7" width="48%" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hensamuel&amp;layout=compact&amp;hide_border=true&amp;bg_color=100d19&amp;title_color=c084fc&amp;text_color=e9d5ff" width="40%" alt="Top languages in public repositories" />
+<img src="https://github-readme-stats.vercel.app/api?username=hensamuel&amp;show_icons=true&amp;hide_border=true&amp;bg_color=100d19&amp;title_color=c084fc&amp;text_color=e9d5ff&amp;icon_color=a855f7" width="420" alt="GitHub statistics" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hensamuel&amp;layout=compact&amp;hide_border=true&amp;bg_color=100d19&amp;title_color=c084fc&amp;text_color=e9d5ff" width="420" alt="Top languages in public repositories" />
 
 [View all public repositories](https://github.com/hensamuel?tab=repositories)
 
