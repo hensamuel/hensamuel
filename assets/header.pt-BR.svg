@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Henrique Samuel — Desenvolvimento de software, Linux e código aberto">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#100d19"/><stop offset="1" stop-color="#211334"/></linearGradient><linearGradient id="accent"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#d8b4fe"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#a78bfa" stroke-opacity=".08"/></pattern></defs>
+<rect x="1" y="1" width="998" height="258" rx="20" fill="url(#bg)" stroke="#583287"/><rect x="2" y="2" width="996" height="256" rx="20" fill="url(#grid)"/>
+<g fill="none" stroke="#a78bfa" stroke-opacity=".35" stroke-width="1.5"><path d="M0 48H180L230 98H300M0 210H160L212 158H275M1000 45H820L770 95H700M1000 215H840L788 163H725"/><circle cx="300" cy="98" r="4"/><circle cx="275" cy="158" r="4"/><circle cx="700" cy="95" r="4"/><circle cx="725" cy="163" r="4"/></g>
+<text x="500" y="49" text-anchor="middle" font-family="monospace" font-size="14" letter-spacing="5" fill="#c4b5fd">HS / DEV</text>
+<text x="500" y="120" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="750" font-size="56" fill="#f4edff">Henrique Samuel</text>
+<rect x="420" y="139" width="160" height="3" rx="1.5" fill="url(#accent)"><animate attributeName="opacity" values=".5;1;.5" dur="4s" repeatCount="indefinite"/></rect>
+<text x="500" y="178" text-anchor="middle" font-family="monospace" font-size="17" fill="#d8b4fe">Desenvolvimento de software · Linux · Código aberto</text>
+<text x="500" y="220" text-anchor="middle" font-family="monospace" font-size="13" letter-spacing="2" fill="#a99bbd">CRIAR / EXPERIMENTAR / APRENDER</text>
+</svg>
