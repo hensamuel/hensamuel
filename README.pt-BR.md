@@ -1,8 +1,8 @@
 <div align="center">
 
-[English](./README.md) · **Português (BR)**
+**Português (BR)** · [English](./README.en.md)
 
-<img src="./assets/header.pt-BR.svg" width="100%" alt="Henrique Samuel — Desenvolvimento de software, Linux e código aberto" />
+<img src="./assets/header.pt-BR.svg" width="100%" alt="Henrique Samuel — Hardware, Linux e tecnologia" />
 
 ### Criar. Experimentar. Aprender.
 
@@ -14,17 +14,24 @@
 
 ## Sobre mim
 
-Sou estudante de Desenvolvimento de Sistemas e entusiasta de Linux, do Brasil. Gosto de criar ferramentas práticas, entender como os softwares funcionam e experimentar novas tecnologias.
+Sou entusiasta de tecnologia, com preferência por hardware e Linux. Gosto de fuçar, montar e testar computadores, investigar problemas e entender como as coisas funcionam na prática.
 
-Meus interesses incluem aplicativos desktop, desenvolvimento multiplataforma, criação de mods para Minecraft e otimização de software.
+Estudo Desenvolvimento de Sistemas, mas não me considero programador. Exploro projetos de software por curiosidade, aprendendo aos poucos e utilizando ferramentas de apoio quando necessário.
 
-## Tecnologias
+## Meus interesses
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=rust,python,java,js,html,css,php,sqlite,git,github,linux,docker&perline=6&theme=dark" alt="Rust, Python, Java, JavaScript, HTML, CSS, PHP, SQLite, Git, GitHub, Linux and Docker" />
+![Hardware](https://img.shields.io/badge/Hardware-181028?style=for-the-badge&logo=microchip&logoColor=c4b5fd)
+![Linux](https://img.shields.io/badge/Linux-181028?style=for-the-badge&logo=linux&logoColor=c4b5fd)
+![Virtualização](https://img.shields.io/badge/Virtualiza%C3%A7%C3%A3o-181028?style=for-the-badge&logo=virtualbox&logoColor=c4b5fd)
+![Otimização](https://img.shields.io/badge/Otimiza%C3%A7%C3%A3o-181028?style=for-the-badge&logo=speedtest&logoColor=c4b5fd)
 
 </div>
+
+- Hardware de computadores, montagem, diagnóstico e desempenho.
+- Linux, sistemas operacionais e virtualização.
+- Experimentação com software, compatibilidade e ferramentas úteis.
 
 ## Projetos em destaque
 
@@ -42,8 +49,6 @@ Meus interesses incluem aplicativos desktop, desenvolvimento multiplataforma, cr
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hensamuel&amp;bg_color=100d19&amp;color=d8b4fe&amp;line=a855f7&amp;point=f3e8ff&amp;area=true&amp;hide_border=true&amp;hide_title=true&amp;custom_title=Atividade%20de%20contribui%C3%A7%C3%B5es" alt="Gráfico de atividade de contribuições no GitHub" />
 
 <img src="https://github-readme-stats.vercel.app/api?username=hensamuel&amp;show_icons=true&amp;hide_border=true&amp;bg_color=100d19&amp;title_color=c084fc&amp;text_color=e9d5ff&amp;icon_color=a855f7&amp;locale=pt-br" width="420" alt="Estatísticas do GitHub" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hensamuel&amp;layout=compact&amp;hide_border=true&amp;bg_color=100d19&amp;title_color=c084fc&amp;text_color=e9d5ff" width="420" alt="Linguagens mais utilizadas em repositórios públicos" />
 
 [Ver todos os repositórios públicos](https://github.com/hensamuel?tab=repositories)
 
