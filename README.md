@@ -40,7 +40,7 @@ Estudo Desenvolvimento de Sistemas, mas não me considero programador. Exploro p
 | [HS Eye Utils](https://github.com/hensamuel/hs-eye-utils) | Utilitários de câmera e visão para Minecraft |
 | [HS VenToys](https://github.com/hensamuel/HS-VenToys) | Criação visual de temas para Ventoy |
 | [Mohuan LED](https://github.com/hensamuel/Mohuan-Led) | Controle experimental de fitas LED Bluetooth para Windows |
-| [Z-Image Turbo Turing](https://github.com/hensamuel/z-image-turbo-turing-4gb) | Fork experimental voltado ao Linux e GPUs Turing |
+| [HS Pocket Controller](https://github.com/hensamuel/HS-Pocket-Controller) | Seu celular em um controle personalizável |
 
 ## Atividade no GitHub
 
