@@ -14,7 +14,7 @@
 
 ## Sobre mim
 
-Sou entusiasta de tecnologia, com preferência por hardware e Linux. Gosto de fuçar, montar e testar computadores, investigar problemas e entender como as coisas funcionam na prática.
+Sou entusiasta de tecnologia, com preferência por hardware e Linux. Gosto de fuçar, montar e testar PCs, investigar problemas e entender como as coisas funcionam na prática.
 
 Estudo Desenvolvimento de Sistemas, mas não me considero programador. Exploro projetos de software por curiosidade, aprendendo aos poucos e utilizando ferramentas de apoio quando necessário.
 
